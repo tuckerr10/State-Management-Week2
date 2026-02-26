@@ -5,9 +5,12 @@ import 'model/counter_model.dart';
 
 void main() {
   runApp(
-    ChangeNotifierProvider(
-      create: (context) => CounterModel(),
-      child: MyApp(),
-    ),
+    ChangeNotifierProvider(create: (context) => CounterModel(), child: MyApp()),
   );
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  
 }
