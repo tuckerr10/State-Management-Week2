@@ -5,4 +5,12 @@ class CounterModel extends ChangeNotifier {
 
   int get angka => _angka;
 
+  void increment() {
+    _angka++;
+    notifyListeners();
+  }
+  void decrement() {
+    _angka--;
+    notifyListeners();
+  }
 }
