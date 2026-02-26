@@ -25,11 +25,7 @@ class _MyHomePageState extends State<MyHomePage> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: <Widget>[
-                Image.asset(
-                  'assets/icon/Calcu.jpg',
-                  width: 100,
-                  height: 100,
-                ),
+                Image.asset('assets/icon/Calcu.jpg', width: 100, height: 100),
                 const Text('You have pushed the button this many times:'),
                 Text(
                   value.angka.toString(),
@@ -57,9 +53,9 @@ class _MyHomePageState extends State<MyHomePage> {
                 child: const Icon(Icons.remove),
               ),
             ],
-          ),        
-        ),
-      }
+          ),
+        );
+      },
     );
   }
 }
