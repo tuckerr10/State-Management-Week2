@@ -25,8 +25,34 @@ class _MyHomePageState extends State<MyHomePage> {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: <Widget>[
-                image.asset(
-                  
+                Image.asset(
+                  'assets/icon/Calcu.jpg',
+                  width: 100,
+                  height: 100,
+                ),
+                const Text('You have pushed the button this many times:'),
+                Text(
+                  value.angka.toString(),
+                  style: Theme.of(context).textTheme.headlineMedium,
+                ),
+              ],
             ),
           ),
+          floatingActionButton: Row(
+            mainAxisAlignment: MainAxisAlignment.end,
+            children: [
+              FloatingActionButton(
+                onPressed: () {
+                  value.increment();
+                },
+                tooltip: 'Increment',
+                child: const Icon(Icons.add),
+              ),
+              
+          )
+            
+        ),
       }
+    );
+  }
+}
